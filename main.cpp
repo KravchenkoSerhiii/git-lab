@@ -26,4 +26,3 @@ int main(int argc, char* argv[]) {
     std::cout << "Bytes: " << chars << "\n";
     return 0;
 }
-// тимчасовий рядок
